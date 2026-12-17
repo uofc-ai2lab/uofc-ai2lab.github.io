@@ -44,8 +44,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/alumni/";
           },
-        },{id: "nav-collaborators",
-          title: "Collaborators",
+        },{id: "nav-",
+          title: "",
           description: "Our research collaborators and academic partners.",
           section: "Navigation",
           handler: () => {
