@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /collaborators/
 title: Collaborators
-permalink: /collaborators.html
+description: Our research collaborators and academic partners.
 nav: true
 nav_order: 7
 ---
