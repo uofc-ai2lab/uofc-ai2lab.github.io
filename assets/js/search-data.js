@@ -46,10 +46,10 @@ ninja.data = [{
           },
         },{id: "nav-collaborators",
           title: "Collaborators",
-          description: "",
+          description: "Our research collaborators and academic partners.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/collaborators.html";
+            window.location.href = "/collaborators/";
           },
         },{id: "nav-contact",
           title: "Contact",
