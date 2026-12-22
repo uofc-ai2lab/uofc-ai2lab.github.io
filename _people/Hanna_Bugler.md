@@ -5,16 +5,6 @@ firstname: Hanna
 lastname: Bugler
 
 description: Postdoctoral Fellow
-department: Electrical and Software Engineering
-
-img: assets/img/people/hanna_bugler.jpg
----
-layout: page
-
-firstname: Hanna
-lastname: Bugler
-
-description: Postdoctoral Fellow
 department: Biomedical Engineering
 
 img: assets/img/people/hanna_bugler.jpg
