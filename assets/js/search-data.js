@@ -1194,8 +1194,8 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project.html";
-            },},{id: "projects-fairness-in-machine-learning",
-          title: 'Fairness in Machine Learning',
+            },},{id: "projects-responsible-ai-for-healthcare-towards-health-equity",
+          title: 'Responsible AI for Healthcare: Towards Health Equity',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project.html";
