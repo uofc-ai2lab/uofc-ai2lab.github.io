@@ -22,54 +22,73 @@ hide_title: true
 
     <div class="collaborator-card">
       <h3>
-        <a href="https://www.linkedin.com/in/johanna-ospel-60a257163/?locale=en_US"
+        <a href="https://profiles.ucalgary.ca/johanna-ospel"
            target="_blank" rel="noopener noreferrer">
           Dr. Johanna Ospel
         </a>
       </h3>
-      <p class="collaborator-position">Neuroradiology Fellow</p>
-      <p class="collaborator-affiliation">University of Calgary</p>
-    </div>
-
-    <div class="collaborator-card">
-      <h3>Dr. Richard Frayne</h3>
-      <p class="collaborator-position">Head</p>
-      <p class="collaborator-affiliation">
-        <a href="https://cumming.ucalgary.ca/labs/vascular-imaging/vascular-imaging"
-           target="_blank" rel="noopener noreferrer">
-          Vascular Imaging Lab
-        </a>
-      </p>
-    </div>
-
-    <div class="collaborator-card">
-      <h3>Dr. Leticia Rittner</h3>
-      <p class="collaborator-position">Head</p>
-      <p class="collaborator-affiliation">
-        <a href="https://miclab.fee.unicamp.br/"
-           target="_blank" rel="noopener noreferrer">
-          Medical Image Computing Lab
-        </a>
-      </p>
-    </div>
-
-    <div class="collaborator-card">
-      <h3>Dr. Yunyan Zhang</h3>
       <p class="collaborator-position">
-        Full Professor of Radiology and Clinical Neuroscience
+        Clinical Associate Professor, Radiology
       </p>
       <p class="collaborator-affiliation">University of Calgary</p>
     </div>
 
     <div class="collaborator-card">
-      <h3>Dr. Roberto Lotufo</h3>
-      <p class="collaborator-position">Chief Technology Officer (CTO)</p>
-      <p class="collaborator-affiliation">
-        <a href="https://neuralmind.ai/en/home-en/"
+      <h3>
+        <a href="https://profiles.ucalgary.ca/richard-frayne"
            target="_blank" rel="noopener noreferrer">
-          NeuralMind
+          Dr. Richard Frayne
         </a>
+      </h3>
+      <p class="collaborator-position">
+        Head,
+        <a href="https://cumming.ucalgary.ca/labs/vascular-imaging/vascular-imaging"
+           target="_blank" rel="noopener noreferrer">Vascular Imaging Lab</a>
       </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://miclab.fee.unicamp.br/teams/leticia-rittner/"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Leticia Rittner
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Head,
+        <a href="https://miclab.fee.unicamp.br/"
+           target="_blank" rel="noopener noreferrer">Medical Image Computing Lab</a>
+      </p>
+      <p class="collaborator-affiliation">University of Campinas</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/yunyan-zhang"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Yunyan Zhang
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Research Associate Professor, Radiology and Clinical Neurosciences
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://www.dca.fee.unicamp.br/~lotufo/biography.html"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Roberto Lotufo
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Chief Technology Officer,
+        <a href="https://neuralmind.ai/en/home-en/"
+           target="_blank" rel="noopener noreferrer">NeuralMind</a>
+      </p>
+      <p class="collaborator-affiliation">University of Campinas</p>
     </div>
 
     <div class="collaborator-card">
@@ -80,7 +99,7 @@ hide_title: true
         </a>
       </h3>
       <p class="collaborator-position">
-        Canada Research Chair in Magnetic Resonance Spectroscopy
+        Canada Research Chair, Magnetic Resonance Spectroscopy
       </p>
       <p class="collaborator-affiliation">University of Calgary</p>
     </div>
@@ -95,15 +114,22 @@ hide_title: true
       <p class="collaborator-position">
         Professor, Institute of Computing
       </p>
-      <p class="collaborator-affiliation">
-        University of Campinas
-      </p>
+      <p class="collaborator-affiliation">University of Campinas</p>
     </div>
 
     <div class="collaborator-card">
-      <h3>Dr. Sayeh Bayat</h3>
-      <p class="collaborator-position">Head</p>
-      <p class="collaborator-affiliation">Healthy City Lab</p>
+      <h3>
+        <a href="https://profiles.ucalgary.ca/sayeh-bayat"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Sayeh Bayat
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Head,
+        <a href="https://www.healthycitylab.ca/"
+           target="_blank" rel="noopener noreferrer">Healthy City Lab</a>
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
     </div>
 
     <div class="collaborator-card">
@@ -115,6 +141,32 @@ hide_title: true
       </h3>
       <p class="collaborator-position">
         Assistant Professor, Electrical and Software Engineering
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/lara-leijser"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Lara Leijser
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Associate Professor, Pediatrics (Newborn Critical Care)
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/paul-mcbeth"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Paul McBeth
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Clinical Associate Professor, Surgery and Critical Care Medicine
       </p>
       <p class="collaborator-affiliation">University of Calgary</p>
     </div>
