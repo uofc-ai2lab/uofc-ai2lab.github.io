@@ -1179,8 +1179,8 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project.html";
-            },},{id: "projects-detection-of-regional-biomarkers-of-brain-ageing-using-magnetic-resonance-imaging",
-          title: 'Detection of Regional Biomarkers of Brain Ageing using Magnetic Resonance Imaging',
+            },},{id: "projects-voxel-level-brain-age-prediction-from-regional-brain-ageing-to-self-supervised-learning",
+          title: 'Voxel-level Brain Age Prediction: From Regional Brain Ageing to Self-supervised Learning',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project.html";
