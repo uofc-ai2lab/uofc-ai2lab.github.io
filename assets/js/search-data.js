@@ -1189,8 +1189,8 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project.html";
-            },},{id: "projects-what-goes-where-a-garbage-classification-system-based-on-images-and-natural-language",
-          title: 'What goes where? A Garbage Classification system based on Images and Natural Language...',
+            },},{id: "projects-human-centred-ai-for-prehospital-trauma-care",
+          title: 'Human-centred AI for Prehospital Trauma Care',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_project.html";
