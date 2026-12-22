@@ -2,7 +2,7 @@
 layout: page
 title: "Voxel-level Brain Age Prediction: From Regional Brain Ageing to Self-supervised Learning"
 description: 
-img: assets/img/project_contents/project01_figure.png
+img: assets/img/project_contents/project01_figure_1.png
 importance: 1
 category: work
 related_publications: true
