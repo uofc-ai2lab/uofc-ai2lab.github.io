@@ -1174,8 +1174,8 @@ ninja.data = [{
           description: "Postdoctoral Fellow",
           section: "People",handler: () => {
               window.location.href = "/people/Sussane_Schmid.html";
-            },},{id: "projects-imri-integrated-magnetic-resonance-imaging",
-          title: 'IMRI - Integrated Magnetic Resonance Imaging',
+            },},{id: "projects-faster-and-smarter-mri-for-glioblastoma-monitoring",
+          title: 'Faster and Smarter MRI for Glioblastoma Monitoring',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project.html";
