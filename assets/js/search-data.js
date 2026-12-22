@@ -1199,6 +1199,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project.html";
+            },},{id: "projects-responsible-ai-for-stroke-lesion-segmentation-and-outcome-prediction",
+          title: 'Responsible AI for Stroke Lesion Segmentation and Outcome Prediction',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project.html";
             },},{
         id: 'social-cv',
         title: 'CV',
