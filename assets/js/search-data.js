@@ -1164,6 +1164,11 @@ ninja.data = [{
           description: "PhD Student",
           section: "People",handler: () => {
               window.location.href = "/people/Farzaneh_Dehghani.html";
+            },},{id: "people-hanna-bugler",
+          title: 'Hanna_bugler',
+          description: "Postdoctoral Fellow",
+          section: "People",handler: () => {
+              window.location.href = "/people/Hanna_Bugler.html";
             },},{id: "people-joanna-lin",
           title: 'Joanna_lin',
           description: "MSc Student",
