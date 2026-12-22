@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://uofc-ai2lab.github.io/sitemap.xml
+Sitemap: https://www.ai2lab.ca/sitemap.xml
