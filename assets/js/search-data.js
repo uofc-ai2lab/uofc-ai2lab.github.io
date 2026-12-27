@@ -1134,11 +1134,26 @@ ninja.data = [{
           description: "Congratulations to Mansi on her successful MSc Defence!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-08-30_mansi-msc-defence.html";
+            },},{id: "news-hanna-receives-hbi-inspires-postdoctoral-fellowship-in-neuroscience",
+          title: 'Hanna receives HBI Inspires Postdoctoral Fellowship in Neuroscience',
+          description: "Congratulations to Hanna on receiving the HBI Inspires Postdoctoral Fellowship in Neuroscience!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-09-01_hanna-hbi-inspires-postdoctoral-fellowship.html";
             },},{id: "news-farzaneh-received-best-paper-runner-up-award-at-miccai-2026",
           title: 'Farzaneh received Best Paper Runner-Up Award at MICCAI 2026',
           description: "Congratulations to Farzaneh on receiving the Best Paper Runner-Up award at MICCAI 2026!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-09-30_farzaneh-miccai-award.html";
+            },},{id: "news-dr-bento-named-to-avenue-calgary-39-s-top-40-under-40",
+          title: 'Dr. Bento named to Avenue Calgary&amp;#39;s Top 40 Under 40',
+          description: "Congratulations to Dr. Bento on being named one of Avenue Calgary&#39;s 2026 Top 40 Under 40!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-10-27_drbento-top-40-under-40.html";
+            },},{id: "news-tasneem-and-arshin-receive-2026-bme-research-excellence-award",
+          title: 'Tasneem and Arshin receive 2026 BME Research Excellence Award',
+          description: "Congratulations to Tasneem and Arshin on receiving the 2026 BME Research Excellence Award!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-12-26_tasneem-and-arshin-bme-research-excellence-award.html";
             },},{id: "people-anik-das",
           title: 'Anik_das',
           description: "Research Assistant",
