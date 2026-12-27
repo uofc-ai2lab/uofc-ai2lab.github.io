@@ -841,16 +841,18 @@ $max-content-width: {{ site.max_width }};
 .alumni-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  font-size: 0.84rem;
+  gap: 0.6rem;
+  font-size: 1.3rem;
+  line-height: 1.2;
 }
 
 .alumni-links a {
+  color: var(--global-text-color);
   text-decoration: none;
 }
 
 .alumni-links a:hover {
-  text-decoration: underline;
+  color: var(--global-theme-color);
 }
 
 
@@ -946,10 +948,6 @@ $max-content-width: {{ site.max_width }};
   .alumni-dept,
   .alumni-current {
     font-size: 0.85rem;
-  }
-
-  .alumni-links {
-    font-size: 0.8rem;
   }
 }
 

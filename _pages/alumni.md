@@ -34,8 +34,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=mOJyKwoAAAAJ&hl=pt-BR" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/pedro-vv-paiva/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=mOJyKwoAAAAJ&hl=pt-BR" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Pedro Paiva on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/pedro-vv-paiva/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Pedro Paiva on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -50,8 +50,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?hl=en&user=EBFetcQAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://ca.linkedin.com/in/mumu-aktar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?hl=en&user=EBFetcQAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Mumu Aktar on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://ca.linkedin.com/in/mumu-aktar" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Mumu Aktar on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -66,8 +66,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?hl=en&user=Fr7gWkkAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://ca.linkedin.com/in/kauetnduarte" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?hl=en&user=Fr7gWkkAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Kaue Duarte on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://ca.linkedin.com/in/kauetnduarte" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Kaue Duarte on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -82,8 +82,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=irO6ttAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://ca.linkedin.com/in/amshamaei" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=irO6ttAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Amir Shamaei on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://ca.linkedin.com/in/amshamaei" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Amir Shamaei on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -107,7 +107,7 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://www.linkedin.com/in/hanna-b-4b013414a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/hanna-b-4b013414a/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Hanna Bugler on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -122,8 +122,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=GykKBo4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/mohammadsahnoon/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=GykKBo4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Mohammad Sahnoon on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/mohammadsahnoon/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Mohammad Sahnoon on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -138,8 +138,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=KletYw0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/peymantahghighi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=KletYw0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Peyman Tahghighi on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/peymantahghighi/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Peyman Tahghighi on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -154,8 +154,8 @@ hide_title: true
             <div class="alumni-dept">Computer Science (University of Campinas)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=KeHisO8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/alexandreribeirolopes/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=KeHisO8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Alexandre Lopes on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/alexandreribeirolopes/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Alexandre Lopes on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -179,8 +179,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=SMnlftkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/stephen-moore-98518b1b7/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=SMnlftkAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Stephen Moore on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/stephen-moore-98518b1b7/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Stephen Moore on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -195,7 +195,7 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=QXwhhCoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+              <a href="https://scholar.google.com/citations?user=QXwhhCoAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Mansi Singhal on Google Scholar"><i class="ai ai-google-scholar"></i></a>
             </div>
           </div>
         </div>
@@ -210,24 +210,24 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=Uh_zgikAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/brooke-kindleman/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=Uh_zgikAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Brooke Kindleman on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/brooke-kindleman/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Brooke Kindleman on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
 
 
-        <!-- Alumni: Zeyad Khaled Samir -->
+        <!-- Alumni: Zeyad Aboyoussef -->
         <div class="alumni-member">
-          <div class="alumni-photo"><img src="{{ '/assets/img/alumni/Zeyad_Khaled_Samir.png' | relative_url }}" alt="Zeyad Khaled Samir"></div>
+          <div class="alumni-photo"><img src="{{ '/assets/img/alumni/Zeyad_Khaled_Samir.png' | relative_url }}" alt="Zeyad Aboyoussef"></div>
 
           <div class="alumni-info">
-            <h3 class="alumni-name">Zeyad Khaled Samir</h3>
+            <h3 class="alumni-name">Zeyad Aboyoussef</h3>
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=NuEeZwEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/zeyad-khaled/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=NuEeZwEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Zeyad Aboyoussef on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/zeyad-khaled/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Zeyad Aboyoussef on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -242,8 +242,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=QeWqb7gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/saadashraf111/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=QeWqb7gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Saad Ashraf on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/saadashraf111/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Saad Ashraf on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -256,8 +256,8 @@ hide_title: true
             <div class="alumni-dept">Visiting Student, Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=yuxbGBwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/ana-caznok-silveira-111013253/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=yuxbGBwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Ana Clara Caznok on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/ana-caznok-silveira-111013253/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Ana Clara Caznok on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -271,7 +271,7 @@ hide_title: true
             <div class="alumni-dept">Visiting Student, Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://www.linkedin.com/in/wesnasimone/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/wesnasimone/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Wesna Araujo on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -285,8 +285,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=BevisaMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/natalia-dubljevic/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=BevisaMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Natalia Dubljevic on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/natalia-dubljevic/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Natalia Dubljevic on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -301,8 +301,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=OhCYnIcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/mahsadibaji/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=OhCYnIcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Mahsa Dibaji on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/mahsadibaji/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Mahsa Dibaji on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -317,8 +317,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=IlSo2DAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/omidomidi77/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=IlSo2DAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Abbas Omidi on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/omidomidi77/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Abbas Omidi on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -345,8 +345,8 @@ hide_title: true
             <div class="alumni-dept">Visiting Student, Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=FQIYLZYAAAAJ&hl=pt-BR" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/gabriel-dias-1a3827139/?locale=en" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=FQIYLZYAAAAJ&hl=pt-BR" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Gabriel Dias on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/gabriel-dias-1a3827139/?locale=en" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Gabriel Dias on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -361,8 +361,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=zW3pptAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/neha-gianchandani/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=zW3pptAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Neha Gianchandani on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/neha-gianchandani/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Neha Gianchandani on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -377,8 +377,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=02UO1p8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/anik-das-5285421a1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=02UO1p8AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Anik Das on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/anik-das-5285421a1/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Anik Das on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -393,7 +393,7 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://www.linkedin.com/in/rodrigo-pommot-berto/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.linkedin.com/in/rodrigo-pommot-berto/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Rodrigo Berto on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -408,8 +408,8 @@ hide_title: true
             <div class="alumni-dept">Biomedical Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=jSfn0_UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/youssef-beauferris/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=jSfn0_UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Youssef Beauferris on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/youssef-beauferris/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Youssef Beauferris on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
@@ -424,8 +424,8 @@ hide_title: true
             <div class="alumni-dept">Electrical and Software Engineering (University of Calgary)</div>
 
             <div class="alumni-links">
-              <a href="https://scholar.google.com/citations?user=B_78YHsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-              <a href="https://www.linkedin.com/in/parisasaat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://scholar.google.com/citations?user=B_78YHsAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Parisa Saat on Google Scholar"><i class="ai ai-google-scholar"></i></a>
+              <a href="https://www.linkedin.com/in/parisasaat/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Parisa Saat on LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
           </div>
         </div>
