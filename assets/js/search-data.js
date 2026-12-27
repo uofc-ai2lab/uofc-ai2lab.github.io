@@ -1164,9 +1164,9 @@ ninja.data = [{
           description: "Congratulations to Hanna on receiving the HBI Inspires Postdoctoral Fellowship in Neuroscience!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-09-01_hanna-hbi-inspires-postdoctoral-fellowship.html";
-            },},{id: "news-farzaneh-received-best-paper-runner-up-award-at-miccai-2026",
-          title: 'Farzaneh received Best Paper Runner-Up Award at MICCAI 2026',
-          description: "Congratulations to Farzaneh on receiving the Best Paper Runner-Up award at MICCAI 2026!",
+            },},{id: "news-farzaneh-received-best-paper-runner-up-award-at-the-joint-faimi-bridge-and-epimi-workshop-at-miccai-2026",
+          title: 'Farzaneh received Best Paper Runner-Up Award at the Joint FAIMI, BRIDGE, and EPIMI...',
+          description: "Congratulations to Farzaneh on receiving the Best Paper Runner-Up award at the Joint FAIMI, BRIDGE, and EPIMI Workshop at MICCAI 2026!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-09-30_farzaneh-miccai-award.html";
             },},{id: "news-dr-elisa-schneider-joins-ai2lab-as-a-canada-impact-postdoctoral-fellow",
