@@ -404,11 +404,6 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather.html";
-            },},{id: "news-dr-ospel-bento-goyal-and-souza-awarded-rsna-grant",
-          title: 'Dr. Ospel, Bento, Goyal and Souza awarded RSNA grant',
-          description: "Congratulations to Dr. Ospel (PI) and Drs. Bento, Goyal, and Souza (co-PIs) on being awarded an RSNA Research Fellow Grant!",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2015-05-01_dr-ospel-bento-goyal-and-souza-awarded-rsna-grant.html";
             },},{id: "news-harshal-patel-and-maheen-hossain-receive-alberta-innovates-summer-research-studentships",
           title: 'Harshal Patel and Maheen Hossain receive Alberta Innovates Summer Research Studentships',
           description: "Congratulations to Harshal Patel and Maheen Hossain on getting the Alberta Innovates Summer Research Studentship! Welcome to our team this summer!",
@@ -1004,6 +999,11 @@ ninja.data = [{
           description: "Congratulations to Stephen Moore on being awarded an NSERC CGS-M scholarship!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2025-04-01_stephen-moore-awarded-nserc-cgs-m-scholarship.html";
+            },},{id: "news-dr-ospel-bento-goyal-and-souza-awarded-rsna-grant",
+          title: 'Dr. Ospel, Bento, Goyal and Souza awarded RSNA grant',
+          description: "Congratulations to Dr. Ospel (PI) and Drs. Bento, Goyal, and Souza (co-PIs) on being awarded an RSNA Research Fellow Grant!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2025-05-01_dr-ospel-bento-goyal-and-souza-awarded-rsna-grant.html";
             },},{id: "news-farzaneh-dehghani-completes-bme-stage-1-candidacy-defence",
           title: 'Farzaneh Dehghani completes BME Stage 1 candidacy defence',
           description: "Congratulations to Farzaneh Dehghani on a successful BME Stage 1 candidacy defence!",
@@ -1204,6 +1204,11 @@ ninja.data = [{
           description: "ML Engineer",
           section: "People",handler: () => {
               window.location.href = "/people/Mehrnaz_Senobari.html";
+            },},{id: "people-mohamed-mahmoud",
+          title: 'Mohamed_mahmoud',
+          description: "MSc Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Mohamed_Mahmoud.html";
             },},{id: "people-nour-khalefa",
           title: 'Nour_khalefa',
           description: "PhD Student",
@@ -1219,6 +1224,11 @@ ninja.data = [{
           description: "PhD Student",
           section: "People",handler: () => {
               window.location.href = "/people/Tasneem_Nasser.html";
+            },},{id: "people-yassien-tawfik",
+          title: 'Yassien_tawfik',
+          description: "MSc Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Yassien_Tawfik.html";
             },},{id: "people-zeyad-aboyoussef",
           title: 'Zeyad_aboyoussef',
           description: "ML Engineer",
