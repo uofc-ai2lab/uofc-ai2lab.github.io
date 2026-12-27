@@ -6,7 +6,7 @@ lastname: Khalefa
 
 description: PhD Student
 department:
-supervision: "Primary supervisor: Dr. Naser El-Sheimy"
+supervision: "Co-supervised with Dr. Naser El-Sheimy"
 
 img:
 
