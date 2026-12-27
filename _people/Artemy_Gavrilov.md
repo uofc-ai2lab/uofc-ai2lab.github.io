@@ -10,7 +10,7 @@ department: Biomedical Engineering
 img: assets/img/people/artemy_gavrilov.jpeg
 
 redirect:
-linkedin_username: 
+linkedin_username: artemy-gavrilov
 
 category: MSc Students
 show: true

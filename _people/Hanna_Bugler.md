@@ -6,11 +6,12 @@ lastname: Bugler
 
 description: Postdoctoral Fellow
 department: Biomedical Engineering
+supervision: "Co-supervised with<br>Dr. Ashley Harris"
 
 img: assets/img/people/hanna_bugler.jpg
 
-redirect:
-linkedin_username:
+redirect: https://scholar.google.com/citations?user=V5lNKLoAAAAJ&hl=pt-BR
+linkedin_username: hanna-b-4b013414a
 
 category: Postdoctoral Fellows
 show: true

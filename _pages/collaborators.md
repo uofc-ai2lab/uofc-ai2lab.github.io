@@ -201,6 +201,25 @@ hide_title: true
       <p class="collaborator-affiliation">University of Calgary</p>
     </div>
 
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/naser-el-sheimy"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Naser El-Sheimy
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Professor, Geomatics Engineering
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+      <p class="collaborator-affiliation">
+        <a href="https://www.linkedin.com/in/naser-el-sheimy-89033b14/"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a> |
+        <a href="https://scholar.google.com/citations?user=gcbNa9kAAAAJ&hl=en"
+           target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      </p>
+    </div>
+
   </div>
 
 </div>
