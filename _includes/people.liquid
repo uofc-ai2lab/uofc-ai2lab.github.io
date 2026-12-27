@@ -1,54 +1,37 @@
 {% assign person_name = person.firstname | append: ' ' | append: person.lastname %}
-<div class="person-card">
+<div class="alumni-member">
 
   {% if person.img %}
-    <div class="person-photo">
-      {% include figure.liquid path=person.img alt=person_name sizes="140px" %}
+    <div class="alumni-photo">
+      {% include figure.liquid path=person.img alt=person_name sizes="110px" %}
     </div>
   {% else %}
-    <div class="person-photo person-photo-empty" aria-hidden="true">
+    <div class="alumni-photo alumni-photo-empty" aria-hidden="true">
       <i class="fas fa-user"></i>
     </div>
   {% endif %}
 
-  <h3 class="person-name">{{ person_name }}</h3>
+  <div class="alumni-info">
+    <h3 class="alumni-name">{{ person_name }}</h3>
 
-  {% if person.description %}
-    <div class="person-position">{{ person.description }}</div>
-  {% endif %}
+    {% if person.description %}
+      <div class="alumni-dept">{{ person.description }}</div>
+    {% endif %}
 
-  {% if person.supervision %}
-    <div class="person-supervision">{{ person.supervision }}</div>
-  {% endif %}
+    {% if person.supervision %}
+      <div class="alumni-dept">{{ person.supervision }}</div>
+    {% endif %}
 
-  {% if person.redirect or person.linkedin_username %}
-    <div class="person-links">
-
-      {% if person.linkedin_username %}
-        <a
-          href="https://www.linkedin.com/in/{{ person.linkedin_username }}"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="LinkedIn"
-          aria-label="{{ person_name }} on LinkedIn"
-        >
-          <i class="fab fa-linkedin"></i>
-        </a>
-      {% endif %}
-
-      {% if person.redirect %}
-        <a
-          href="{{ person.redirect }}"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Google Scholar"
-          aria-label="{{ person_name }} on Google Scholar"
-        >
-          <i class="ai ai-google-scholar"></i>
-        </a>
-      {% endif %}
-
-    </div>
-  {% endif %}
+    {% if person.redirect or person.linkedin_username %}
+      <div class="alumni-links">
+        {% if person.redirect %}
+          <a href="{{ person.redirect }}" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        {% endif %}
+        {% if person.linkedin_username %}
+          <a href="https://www.linkedin.com/in/{{ person.linkedin_username }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
 
 </div>

@@ -6,7 +6,7 @@ lastname: Dehghani
 
 description: PhD Student
 department: Biomedical Engineering
-supervision: "Co-supervised with<br>Dr. Sayeh Bayat"
+supervision: "Co-supervised with Dr. Sayeh Bayat"
 
 img: assets/img/people/farzaneh_dehghani.jpg
 

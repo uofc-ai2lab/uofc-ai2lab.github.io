@@ -6,7 +6,7 @@ lastname: Nasser
 
 description: PhD Student
 department:
-supervision: "Primary supervisor:<br>Dr. Naser El-Sheimy"
+supervision: "Primary supervisor: Dr. Naser El-Sheimy"
 
 img:
 

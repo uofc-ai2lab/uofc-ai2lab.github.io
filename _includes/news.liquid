@@ -49,6 +49,10 @@
               </p>
             {% endif %}
 
+            {% if item.image_credit %}
+              <p class="ai2lab-news-credit">Photo: {{ item.image_credit }}</p>
+            {% endif %}
+
           </div>
         </article>
 

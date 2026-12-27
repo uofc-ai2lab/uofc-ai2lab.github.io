@@ -6,7 +6,7 @@ lastname: Song
 
 description: PhD Student
 department:
-supervision: "Primary supervisor:<br>Dr. Ronnie Santos"
+supervision: "Primary supervisor: Dr. Ronnie Santos"
 
 img:
 
