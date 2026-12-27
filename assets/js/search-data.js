@@ -1094,6 +1094,11 @@ ninja.data = [{
           description: "Congratulations to Brooke on having her paper accepted at EMBC 2026!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-04-30_brooke-embc-paper.html";
+            },},{id: "news-dr-souza-awarded-cfi-jelf-for-glioblastoma-mri-project",
+          title: 'Dr. Souza awarded CFI JELF for glioblastoma MRI project',
+          description: "Congratulations to Dr. Souza on being awarded a CFI John R. Evans Leaders Fund (JELF) grant for his project “Faster and Smarter MRI for Glioblastoma Monitoring”!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-06-01_drsouza-cfi-jelf.html";
             },},{id: "news-zeyad-successfully-completes-msc-defence",
           title: 'Zeyad successfully completes MSc defence',
           description: "Congratulations to Zeyad on his successful MSc Defence!",
@@ -1109,6 +1114,11 @@ ninja.data = [{
           description: "Congratulations to Brooke for presenting their work at the IEEE EMBC 2026!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-07-30_brooke-embc-poster.html";
+            },},{id: "news-dr-souza-awarded-sdtech-ab-grant-for-prehospital-trauma-project",
+          title: 'Dr. Souza awarded SDTech AB grant for prehospital trauma project',
+          description: "Congratulations to Dr. Souza on being awarded a Space-Defence Technologies Alberta (SDTech AB) grant for his project “Human-centred AI for Prehospital Trauma Care”!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-08-01_drsouza-sdtech-ab-grant.html";
             },},{id: "news-andrea-presents-at-the-bme-undergraduate-summer-symposium",
           title: 'Andrea presents at the BME Undergraduate Summer Symposium',
           description: "Congratulations to Andrea for presenting their work at the 20th Annual BME Undergraduate Summer Symposium!",
@@ -1144,6 +1154,11 @@ ninja.data = [{
           description: "Congratulations to Farzaneh on receiving the Best Paper Runner-Up award at MICCAI 2026!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-09-30_farzaneh-miccai-award.html";
+            },},{id: "news-dr-elisa-schneider-joins-ai2lab-as-a-canada-impact-postdoctoral-fellow",
+          title: 'Dr. Elisa Schneider joins AI2Lab as a Canada Impact+ Postdoctoral Fellow',
+          description: "Welcome to Dr. Elisa Schneider, who joins the lab as a Canada Impact+ Postdoctoral Fellow!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-10-01_elisa-joins-ai2lab.html";
             },},{id: "news-dr-bento-named-to-avenue-calgary-39-s-top-40-under-40",
           title: 'Dr. Bento named to Avenue Calgary&amp;#39;s Top 40 Under 40',
           description: "Congratulations to Dr. Bento on being named one of Avenue Calgary&#39;s 2026 Top 40 Under 40!",
