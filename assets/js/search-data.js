@@ -1174,11 +1174,41 @@ ninja.data = [{
           description: "MSc Student",
           section: "People",handler: () => {
               window.location.href = "/people/Joanna_Lin.html";
+            },},{id: "people-le-song",
+          title: 'Le_song',
+          description: "PhD Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Le_Song.html";
+            },},{id: "people-meg-ghias",
+          title: 'Meg_ghias',
+          description: "ML Engineer",
+          section: "People",handler: () => {
+              window.location.href = "/people/Meg_Ghias.html";
+            },},{id: "people-mehrnaz-senobari",
+          title: 'Mehrnaz_senobari',
+          description: "ML Engineer",
+          section: "People",handler: () => {
+              window.location.href = "/people/Mehrnaz_Senobari.html";
+            },},{id: "people-nour-khalefa",
+          title: 'Nour_khalefa',
+          description: "PhD Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Nour_Khalefa.html";
             },},{id: "people-sussane-schmid",
           title: 'Sussane_schmid',
           description: "Postdoctoral Fellow",
           section: "People",handler: () => {
               window.location.href = "/people/Sussane_Schmid.html";
+            },},{id: "people-tasneem-nasser",
+          title: 'Tasneem_nasser',
+          description: "PhD Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Tasneem_Nasser.html";
+            },},{id: "people-zeyad-aboyoussef",
+          title: 'Zeyad_aboyoussef',
+          description: "ML Engineer",
+          section: "People",handler: () => {
+              window.location.href = "/people/Zeyad_Aboyoussef.html";
             },},{id: "projects-faster-and-smarter-mri-for-glioblastoma-monitoring",
           title: 'Faster and Smarter MRI for Glioblastoma Monitoring',
           description: "",
