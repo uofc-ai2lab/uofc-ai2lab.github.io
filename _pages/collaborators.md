@@ -171,6 +171,36 @@ hide_title: true
       <p class="collaborator-affiliation">University of Calgary</p>
     </div>
 
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/zahra-abbasi"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Zahra Abbasi
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Head,
+        <a href="https://sensorlab.ca/"
+           target="_blank" rel="noopener noreferrer">Calgary Sensor Lab</a>
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/ronnie-de-souza-santos"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Ronnie Santos
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Head,
+        <a href="https://www.drdesouzasantos.com/"
+           target="_blank" rel="noopener noreferrer">PLURISE Lab</a>
+      </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
+    </div>
+
   </div>
 
 </div>
