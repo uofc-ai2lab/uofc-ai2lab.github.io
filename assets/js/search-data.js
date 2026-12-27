@@ -1089,6 +1089,11 @@ ninja.data = [{
           description: "Congratulations to Dr. Bento on receiving the Women in Engineering &amp; Geoscience Champion Award!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-03-30_dr-bento-receives-women-in-engineering-geoscience-champion-award.html";
+            },},{id: "news-mohammad-successfully-completes-phd-defence",
+          title: 'Mohammad successfully completes PhD defence',
+          description: "Congratulations to Dr. Mohammad Sahnoon on his successful PhD defence!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-04-01_mohammad-sahnoon-phd-defence.html";
             },},{id: "news-brooke-paper-accepted-at-embc-2026",
           title: 'Brooke paper accepted at EMBC 2026',
           description: "Congratulations to Brooke on having her paper accepted at EMBC 2026!",
@@ -1099,6 +1104,16 @@ ninja.data = [{
           description: "Congratulations to Dr. Souza on being awarded a CFI John R. Evans Leaders Fund (JELF) grant for his project “Faster and Smarter MRI for Glioblastoma Monitoring”!",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_2026-06-01_drsouza-cfi-jelf.html";
+            },},{id: "news-hanna-successfully-completes-phd-defence",
+          title: 'Hanna successfully completes PhD defence',
+          description: "Congratulations to Dr. Hanna Bugler on her successful PhD defence!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-06-01_hanna-bugler-phd-defence.html";
+            },},{id: "news-stephen-successfully-completes-msc-defence",
+          title: 'Stephen successfully completes MSc defence',
+          description: "Congratulations to Stephen Moore on his successful MSc defence!",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2026-07-01_stephen-moore-msc-defence.html";
             },},{id: "news-zeyad-successfully-completes-msc-defence",
           title: 'Zeyad successfully completes MSc defence',
           description: "Congratulations to Zeyad on his successful MSc Defence!",
@@ -1209,6 +1224,11 @@ ninja.data = [{
           description: "PhD Student",
           section: "People",handler: () => {
               window.location.href = "/people/Le_Song.html";
+            },},{id: "people-marjaneh-hosseini",
+          title: 'Marjaneh_hosseini',
+          description: "PhD Student",
+          section: "People",handler: () => {
+              window.location.href = "/people/Marjaneh_Hosseini.html";
             },},{id: "people-meg-ghias",
           title: 'Meg_ghias',
           description: "ML Engineer",
