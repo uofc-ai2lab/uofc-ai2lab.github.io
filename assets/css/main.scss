@@ -121,6 +121,11 @@ $max-content-width: {{ site.max_width }};
   scrollbar-width: thin;
 }
 
+/* Keep the first item clear of the fixed menu bar when changing news pages */
+.ai2lab-news-wrapper {
+  scroll-margin-top: 110px;
+}
+
 .ai2lab-news-card {
   margin-bottom: 1.5rem;
   padding-bottom: 1.5rem;
@@ -139,8 +144,10 @@ $max-content-width: {{ site.max_width }};
 .ai2lab-news-image {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  aspect-ratio: 4 / 3;
+  object-fit: contain; /* show the whole picture, never crop it */
+  background: #fff;
+  border: 1px solid var(--global-divider-color);
   border-radius: 6px;
   transition: opacity 0.2s ease;
 }
@@ -204,14 +211,32 @@ $max-content-width: {{ site.max_width }};
   text-decoration: none;
 }
 
-.ai2lab-all-news .ai2lab-news-image {
-  display: block;
-  width: 75%;
-  max-width: 400px;
-  height: 180px;
-  object-fit: cover;
-  object-position: center;
-  margin: 0 auto;
+/* All-news page: picture on the left, text on the right */
+.ai2lab-all-news .ai2lab-news-card:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.ai2lab-all-news .ai2lab-news-image-link {
+  flex: 0 0 240px;
+  margin-bottom: 0;
+}
+
+.ai2lab-all-news .ai2lab-news-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 500px) {
+  .ai2lab-all-news .ai2lab-news-card:not([hidden]) {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .ai2lab-all-news .ai2lab-news-image-link {
+    flex-basis: 120px;
+  }
 }
 
 /* News pagination */
@@ -335,6 +360,110 @@ $max-content-width: {{ site.max_width }};
 
 
 
+
+
+/* =========================================
+   AI2Lab People
+   ========================================= */
+
+.members-group {
+  margin-bottom: 2.5rem;
+}
+
+.members-group h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--global-divider-color);
+  color: var(--global-text-color-light);
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+
+.members-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 160px);
+  gap: 2rem 1.5rem;
+}
+
+.member {
+  text-align: center;
+}
+
+.member-photo {
+  width: 160px;
+  max-width: 100%;
+  margin: 0 auto 0.9rem;
+}
+
+.member-photo figure {
+  margin: 0;
+}
+
+.member-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+
+/* Shown when a person has no photo */
+.member-photo-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--global-divider-color);
+  color: var(--global-text-color-light);
+  font-size: 4rem;
+}
+
+.member-name {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.member-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+  font-size: 1.3rem;
+  line-height: 1.2;
+}
+
+.member-links a {
+  color: var(--global-text-color);
+}
+
+.member-links a:hover {
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+.member-role {
+  color: var(--global-text-color-light);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.member-supervision {
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 500px) {
+  .members-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1rem;
+  }
+}
 
 
 /* =========================================
@@ -668,26 +797,6 @@ $max-content-width: {{ site.max_width }};
   border-radius: 50%;
 }
 
-.alumni-photo figure {
-  margin: 0;
-}
-
-.people-page .alumni-photo img {
-  object-position: center top;
-}
-
-/* Shown when a person has no photo */
-.alumni-photo-empty {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 110px;
-  border-radius: 50%;
-  background: var(--global-divider-color);
-  color: var(--global-text-color-light);
-  font-size: 2.75rem;
-}
-
 
 /* =========================================
    Information
@@ -828,11 +937,6 @@ $max-content-width: {{ site.max_width }};
   .alumni-photo img {
     width: 85px;
     height: 85px;
-  }
-
-  .alumni-photo-empty {
-    height: 85px;
-    font-size: 2.1rem;
   }
 
   .alumni-name {

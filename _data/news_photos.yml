@@ -1,0 +1,28 @@
+# Generic photos for news items that have no photo of their own.
+#
+# Used when an item's image is /assets/img/news/default_<type>.svg. The type can be
+# overridden for one item with "photo_type: <type>" in its front matter.
+# If a type has several photos, items alternate between them. If a photo cannot
+# load, the default_<type>.svg icon is shown instead.
+#
+# All photos are free to use under the Unsplash License (https://unsplash.com/license).
+# To host one yourself, save it in assets/img/news and put its path here.
+award:
+  - https://images.unsplash.com/photo-1578269174936-2709b6aeb913?w=480&h=360&fit=crop&q=75&auto=format
+  - https://images.unsplash.com/photo-1764874299025-d8b2251f307d?w=480&h=360&fit=crop&q=75&auto=format
+defence:
+  - https://images.unsplash.com/photo-1627556704302-624286467c65?w=480&h=360&fit=crop&q=75&auto=format
+  - https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=480&h=360&fit=crop&q=75&auto=format
+publication:
+  - https://images.unsplash.com/photo-1532153955177-f59af40d6472?w=480&h=360&fit=crop&q=75&auto=format
+  - https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=480&h=360&fit=crop&q=75&auto=format
+grant:
+  - https://images.unsplash.com/photo-1631563019676-dade0dbdb8fc?w=480&h=360&fit=crop&q=75&auto=format
+  - https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=480&h=360&fit=crop&q=75&auto=format
+event:
+  - https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=480&h=360&fit=crop&q=75&auto=format
+  - https://images.unsplash.com/photo-1627931539006-d5c4677e05ea?w=480&h=360&fit=crop&q=75&auto=format
+team:
+  - https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=480&h=360&fit=crop&q=75&auto=format
+hike:
+  - https://images.unsplash.com/photo-1551632811-561732d1e306?w=480&h=360&fit=crop&q=75&auto=format

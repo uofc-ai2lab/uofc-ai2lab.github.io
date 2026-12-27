@@ -212,12 +212,19 @@ hide_title: true
         Professor, Geomatics Engineering
       </p>
       <p class="collaborator-affiliation">University of Calgary</p>
-      <p class="collaborator-affiliation">
-        <a href="https://www.linkedin.com/in/naser-el-sheimy-89033b14/"
-           target="_blank" rel="noopener noreferrer">LinkedIn</a> |
-        <a href="https://scholar.google.com/citations?user=gcbNa9kAAAAJ&hl=en"
-           target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    </div>
+
+    <div class="collaborator-card">
+      <h3>
+        <a href="https://profiles.ucalgary.ca/sangjune-lee"
+           target="_blank" rel="noopener noreferrer">
+          Dr. Laurence Lee
+        </a>
+      </h3>
+      <p class="collaborator-position">
+        Clinical Assistant Professor, Oncology (Radiation Oncology)
       </p>
+      <p class="collaborator-affiliation">University of Calgary</p>
     </div>
 
   </div>

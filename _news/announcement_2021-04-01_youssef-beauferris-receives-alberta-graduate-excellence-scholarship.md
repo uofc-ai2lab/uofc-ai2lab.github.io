@@ -5,7 +5,7 @@ inline: false
 
 title: "Youssef Beauferris receives Alberta Graduate Excellence Scholarship"
 description: "Congratulations to Youssef Beauferris on getting the Alberta Graduate Excellence Scholarships award!"
-image: /assets/img/news/placeholder.jpg
+image: /assets/img/news/default_award.svg
 ---
 
 Congratulations to Youssef Beauferris on getting the Alberta Graduate Excellence Scholarships award!

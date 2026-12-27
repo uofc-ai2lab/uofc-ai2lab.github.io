@@ -5,7 +5,7 @@ inline: false
 
 title: "Neha successfully completes MSc defence"
 description: "Congratulations to Neha on her successful MSc defence!"
-image: /assets/img/news/placeholder.jpg
+image: /assets/img/news/default_defence.svg
 ---
 
 Congratulations to Neha on her successful MSc defence!

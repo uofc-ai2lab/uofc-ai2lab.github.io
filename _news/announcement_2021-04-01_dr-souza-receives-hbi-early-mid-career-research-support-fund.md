@@ -5,7 +5,7 @@ inline: false
 
 title: "Dr. Souza receives HBI Early/Mid-Career Research Support Fund"
 description: "Congratulations to Dr. Souza on receiving the HBI Early/Mid-Career (E/MC) Research Support Fund!"
-image: /assets/img/news/placeholder.jpg
+image: /assets/img/news/default_grant.svg
 ---
 
 Congratulations to Dr. Souza on receiving the HBI Early/Mid-Career (E/MC) Research Support Fund!

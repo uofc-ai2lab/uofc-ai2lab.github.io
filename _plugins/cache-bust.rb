@@ -21,7 +21,7 @@ module Jekyll
 
       def directory_files_content
         target_path = File.join(directory, '**', '*')
-        Dir[target_path].map{|f| File.read(f) unless File.directory?(f) }.join
+        Dir[target_path].map{|f| File.binread(f) unless File.directory?(f) }.join
       end
 
       def file_content
@@ -42,8 +42,10 @@ module Jekyll
       CacheDigester.new(file_name: file_name, directory: nil).digest!
     end
 
+    # Folders whose changes should make browsers fetch main.css again. Templates and
+    # pages count too, because PurgeCSS keeps only the styles they use.
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      CacheDigester.new(file_name: file_name, directory: '{_sass,assets/css,_includes,_layouts,_pages}').digest!
     end
   end
 end

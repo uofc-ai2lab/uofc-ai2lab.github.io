@@ -11,11 +11,24 @@
         <article class="ai2lab-news-card">
 
           {% if item.image %}
+            {% assign news_image = item.image | relative_url %}
+            {% assign news_image_fallback = nil %}
+            {% if item.image contains '/default_' %}
+              {% assign photo_type = item.image | split: '/default_' | last | remove: '.svg' %}
+              {% if item.photo_type %}{% assign photo_type = item.photo_type %}{% endif %}
+              {% assign photos = site.data.news_photos[photo_type] %}
+              {% if photos %}
+                {% assign photo_index = item.title | size | modulo: photos.size %}
+                {% assign news_image_fallback = news_image %}
+                {% assign news_image = photos[photo_index] | relative_url %}
+              {% endif %}
+            {% endif %}
             <a href="{{ item.url | relative_url }}"
                class="ai2lab-news-image-link">
               <img
-                src="{{ item.image | relative_url }}"
+                src="{{ news_image }}"
                 alt="{{ item.title }}"
+                {% if news_image_fallback %}onerror="this.onerror=null;this.src='{{ news_image_fallback }}'"{% endif %}
                 class="ai2lab-news-image"
                 loading="lazy">
             </a>
@@ -104,7 +117,7 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
 
-    function showPage(page) {
+    function showPage(page, scroll) {
       currentPage = page;
 
       cards.forEach(function (card, index) {
@@ -130,7 +143,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         button.addEventListener('click', function () {
-          showPage(i);
+          showPage(i, true);
         });
 
         numbers.appendChild(button);
@@ -142,18 +155,21 @@ document.addEventListener('DOMContentLoaded', function () {
         'Showing news ' + start + '–' + end +
         ' of ' + cards.length;
 
-      wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Only scroll when a visitor changes page, not when the page first loads
+      if (scroll) {
+        wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
 
     prev.addEventListener('click', function () {
-      if (currentPage > 1) showPage(currentPage - 1);
+      if (currentPage > 1) showPage(currentPage - 1, true);
     });
 
     next.addEventListener('click', function () {
-      if (currentPage < totalPages) showPage(currentPage + 1);
+      if (currentPage < totalPages) showPage(currentPage + 1, true);
     });
 
-    showPage(1);
+    showPage(1, false);
   });
 });
 </script>
